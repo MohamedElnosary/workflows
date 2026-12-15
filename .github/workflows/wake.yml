@@ -1,9 +1,9 @@
-name: Wake Streamlit App
+name: Wake Streamlit Apps
 
 on:
   schedule:
-    - cron: "0 */4 * * *"  # كل 4 ساعات (عدّلها لو حابب)
-  workflow_dispatch:       # عشان تقدر تشغله يدوي من تبويب Actions
+    - cron: "0 */4 * * *"
+  workflow_dispatch:
 
 jobs:
   wake:
@@ -23,5 +23,5 @@ jobs:
 
       - name: Run wake script
         env:
-          STREAMLIT_APP_URL: "https://osama-lab-hr-oajwkjwsfappppcc67kaarhf.streamlit.app/"
+          STREAMLIT_APP_URLS: "https://osama-lab-hr-oajwkjwsfappppcc67kaarhf.streamlit.app/,https://osama-lab-erp-8qgt3rswk8tfnpj9brzrpw.streamlit.app/#ajmaly-alrsyd-alkly-lkl-thlyl-snf-wmdt-kfayth"
         run: python wake_app.py
